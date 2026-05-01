@@ -1,0 +1,86 @@
+# ===========================
+#  Visual Studio - carpeta local
+# ===========================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ===========================
+#  Compilados - bin/ y obj/
+# ===========================
+[Bb]in/
+[Oo]bj/
+
+# ===========================
+#  ClickOnce / Publish
+# ===========================
+AppGymFree/publish/
+publish/
+app.publish/
+*.application
+*.deploy
+setup.exe
+publish.zip
+
+# ===========================
+#  Base de datos
+# ===========================
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.ide
+*.ide-shm
+*.ide-wal
+db.lock
+
+# ===========================
+#  Ficheros temporales de compilación
+# ===========================
+*.cache
+*.tmp
+*.log
+TemporaryGeneratedFile_*.cs
+TempPE/
+
+# ===========================
+#  Binarios y símbolos de depuración
+# ===========================
+*.exe
+*.pdb
+*.manifest
+*.dll
+
+# ===========================
+#  NuGet
+# ===========================
+packages/
+*.nupkg
+.nuget/
+
+# ===========================
+#  macOS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ===========================
+#  Windows
+# ===========================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ===========================
+#  Linux
+# ===========================
+*~
+
+# ===========================
+#  Other resources
+# ===========================
+AppGymFree/Resources/
+*.ico

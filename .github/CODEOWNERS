@@ -1,0 +1,14 @@
+# Sebastián Campos es el responsable de todo el repositorio
+*  @isaack3
+
+# Código fuente principal
+* AppGymFree/  @isaack3
+
+# Ficheros de configuración del proyecto
+* *.csproj     @isaack3
+* *.sln        @isaack3
+
+# Código de acceso y validación (ficheros críticos)
+* AppGymFree/ValidarApp.cs     @isaack3
+* AppGymFree/MacAddress.cs     @isaack3
+* AppGymFree/GetConexion.cs    @isaack3

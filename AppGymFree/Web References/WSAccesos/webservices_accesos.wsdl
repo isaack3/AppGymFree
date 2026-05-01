@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="urn:" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns="http://schemas.xmlsoap.org/wsdl/" targetNamespace="urn:" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="urn:">
+      <xsd:import namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+      <xsd:import namespace="http://schemas.xmlsoap.org/wsdl/" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="accesoRequest">
+    <wsdl:part name="usuario_rut" type="xsd:string" />
+    <wsdl:part name="key_mac" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:message name="accesoResponse">
+    <wsdl:part name="retorno" type="xsd:string" />
+  </wsdl:message>
+  <wsdl:portType name="WSPortType">
+    <wsdl:operation name="acceso">
+      <wsdl:input message="tns:accesoRequest" />
+      <wsdl:output message="tns:accesoResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WSBinding" type="tns:WSPortType">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" style="rpc" />
+    <wsdl:operation name="acceso">
+      <soap:operation soapAction="http://dscode.cl/ws/webservices_accesos.php/acceso" style="rpc" />
+      <wsdl:input>
+        <soap:body use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="encoded" encodingStyle="http://schemas.xmlsoap.org/soap/encoding/" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WS">
+    <wsdl:port name="WSPort" binding="tns:WSBinding">
+      <soap:address location="http://dscode.cl/ws/webservices_accesos.php" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
