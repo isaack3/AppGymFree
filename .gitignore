@@ -78,9 +78,3 @@ $RECYCLE.BIN/
 #  Linux
 # ===========================
 *~
-
-# ===========================
-#  Other resources
-# ===========================
-AppGymFree/Resources/
-*.ico
